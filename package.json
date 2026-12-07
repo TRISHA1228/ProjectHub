@@ -25,5 +25,15 @@
     "project-showcase"
   ],
   "author": "Sai Sabbarapu",
-  "license": "MIT"
+  "license": "MIT",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/saisabbarapu/PROJECTHUB.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/saisabbarapu/PROJECTHUB/issues"
+  },
+  "homepage": "https://github.com/saisabbarapu/PROJECTHUB#readme"
 }
