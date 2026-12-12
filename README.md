@@ -379,6 +379,6 @@ Open **[http://localhost:3000](http://localhost:3000)** in your browser! 🎉
 
 ## 📄 License & Author
 
-Developed with ❤️ by **Sai Sabbarapu**.
+Developed with ❤️ by **Sai Sabbarapu**,**Trisha Kumari Sahu**.
 
 Distributed under the **MIT License**. See `LICENSE` for more information.
